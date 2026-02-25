@@ -97,7 +97,7 @@ public class StaffChatCommand implements SimpleCommand {
                 .replace("%group%", group)
                 .replace("%player%", sender.getUsername())
                 .replace("%message%", message)
-                .replace("%channel%", channelName); // Added channel placeholder support
+                .replace("%channel%", channelName);
 
         Component component = LegacyComponentSerializer.legacyAmpersand().deserialize(prefix + formattedMessage);
 

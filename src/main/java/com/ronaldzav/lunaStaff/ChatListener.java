@@ -20,38 +20,25 @@ public class ChatListener {
     public void onPlayerChat(PlayerChatEvent event) {
         Player player = event.getPlayer();
 
-        // Check if player has staff chat toggled on
         if (plugin.getChannelManager().isStaffChatToggled(player)) {
-            // Check if it's a command (starts with /), we usually don't want to intercept commands
-            // unless you want to block commands while in staff chat mode (usually not recommended)
-            // Velocity's PlayerChatEvent might not fire for commands depending on version/config, 
-            // but it's good practice to check if the message is just text.
-            // In Velocity 3.x, PlayerChatEvent is for chat messages.
             
             String message = event.getMessage();
-            
-            // If it's a command, let it pass
+
             if (message.startsWith("/")) {
                 return;
             }
 
-            // Cancel the public chat event
             event.setResult(PlayerChatEvent.ChatResult.denied());
 
-            // Send to staff chat
             String group = getPlayerGroup(player);
             String channelId = plugin.getChannelManager().getPlayerChannel(player);
 
-            // Reuse the logic from StaffChatCommand
             broadcastStaffMessage(player, group, channelId, message);
             plugin.getDiscordManager().sendToDiscord(player.getUsername(), group, channelId, message);
         }
     }
 
-    // Helper methods duplicated from StaffChatCommand (could be moved to a utility class to avoid duplication)
     private String getPlayerGroup(Player player) {
-        // We need to access the config safely. 
-        // Using the same logic as in StaffChatCommand but adapted for the listener context
         try {
             var groupsSection = plugin.getConfigManager().getGroups().getSection("groups");
             if (groupsSection != null) {

@@ -31,7 +31,6 @@ public class ChatCommand implements SimpleCommand {
         String[] args = invocation.arguments();
 
         if (args.length > 0) {
-            // Handle subcommands for clicking
             if (args[0].equalsIgnoreCase("select") && args.length > 1) {
                 String channelId = args[1];
                 if (plugin.getChannelManager().hasChannelPermission(player, channelId)) {
@@ -83,11 +82,6 @@ public class ChatCommand implements SimpleCommand {
                 boolean isDefault = defaultChannel.equals(channelId);
 
                 Component channelComponent = LegacyComponentSerializer.legacyAmpersand().deserialize(displayName);
-                
-                // Removed the green color logic for current channel on the name itself
-                // if (isCurrent) {
-                //    channelComponent = channelComponent.decoration(TextDecoration.BOLD, true).color(NamedTextColor.GREEN);
-                // }
 
                 Component selectButton;
                 if (isCurrent) {
