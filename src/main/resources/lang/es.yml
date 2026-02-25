@@ -1,0 +1,20 @@
+# Mensajes en Español
+config-version: 1
+
+no-permission: "&cNo tienes permiso para usar este comando."
+reload-success: "&aConfiguración recargada correctamente."
+usage: "&cUso: /staffchat <mensaje>"
+toggle-enabled: "&aHas activado el chat de staff."
+toggle-disabled: "&cHas desactivado el chat de staff."
+channel-selected: "&aHas seleccionado el canal: "
+channel-default-set: "&aHas establecido como predeterminado el canal: "
+channel-no-permission: "&cNo tienes permiso para este canal."
+only-players: "&cSolo los jugadores pueden usar este comando."
+menu-header: "       Selecciona un Canal de Chat      "
+menu-select-hover: "Click para hablar en este canal"
+menu-default-hover: "Click para establecer como predeterminado"
+menu-select-button: "&e[Seleccionar]"
+menu-selected-button: "&a[Seleccionado]"
+status-header: "       Estado del Staff Online      "
+status-no-staff: "&7No hay staff conectado."
+status-no-groups: "&cNo hay grupos configurados."

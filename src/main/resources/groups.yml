@@ -1,0 +1,16 @@
+# Staff Group Configuration
+config-version: 1
+
+# The permission will be lunastaff.chat.<group_name>
+# The order determines priority (top to bottom)
+
+groups:
+  admin:
+    display-name: "&cAdmin"
+    permission: "lunastaff.chat.admin"
+  mod:
+    display-name: "&aMod"
+    permission: "lunastaff.chat.mod"
+  helper:
+    display-name: "&eHelper"
+    permission: "lunastaff.chat.helper"

@@ -1,0 +1,11 @@
+# Discord Configuration
+config-version: 1
+
+enabled: true
+webhook-url: ""
+username: "LunaStaff Bot"
+avatar-url: ""
+
+# Discord message format
+# Placeholders: %group%, %player%, %message%, %channel%
+message-format: "**[%channel%]** **[%group%]** %player%: %message%"

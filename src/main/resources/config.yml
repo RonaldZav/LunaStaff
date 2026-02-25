@@ -1,0 +1,13 @@
+# LunaStaff Main Configuration
+config-version: 1
+
+# Language selection (filename in the lang folder without .yml)
+# Available: en, es
+language: en
+
+# Plugin prefix in messages
+prefix: "&8[&bLunaStaff&8] "
+
+# Chat format
+# Placeholders: %group%, %player%, %message%, %channel%
+chat-format: "&8[%channel%&8] &8[&b%group%&8] &f%player%: &7%message%"

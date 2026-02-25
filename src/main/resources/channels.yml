@@ -1,0 +1,21 @@
+# StaffChat Channel Configuration
+config-version: 1
+
+# Here you define the different available channels.
+
+channels:
+  global:
+    display-name: "&bGlobal"
+    permission: "lunastaff.channel.global"
+    default: true
+    private: false # If true, messages in this channel will NOT be sent to Discord
+  admin:
+    display-name: "&cAdmin Only"
+    permission: "lunastaff.channel.admin"
+    default: false
+    private: true
+  mod:
+    display-name: "&aModerators"
+    permission: "lunastaff.channel.mod"
+    default: false
+    private: false

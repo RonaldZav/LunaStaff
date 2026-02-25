@@ -1,0 +1,20 @@
+# English Messages
+config-version: 1
+
+no-permission: "&cYou do not have permission to use this command."
+reload-success: "&aConfiguration reloaded successfully."
+usage: "&cUsage: /staffchat <message>"
+toggle-enabled: "&aYou have enabled staff chat."
+toggle-disabled: "&cYou have disabled staff chat."
+channel-selected: "&aYou have selected the channel: "
+channel-default-set: "&aYou have set as default the channel: "
+channel-no-permission: "&cYou do not have permission for this channel."
+only-players: "&cOnly players can use this command."
+menu-header: "       Select a Chat Channel      "
+menu-select-hover: "Click to speak in this channel"
+menu-default-hover: "Click to set as default"
+menu-select-button: "&e[Select]"
+menu-selected-button: "&a[Selected]"
+status-header: "       Staff Online Status      "
+status-no-staff: "&7No staff online."
+status-no-groups: "&cNo groups configured."

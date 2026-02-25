@@ -1,0 +1,10 @@
+com/ronaldzav/lunaStaff/LunaStaff.class
+com/ronaldzav/lunaStaff/LunaStaffCommand.class
+com/ronaldzav/lunaStaff/ChatCommand.class
+com/ronaldzav/lunaStaff/ConfigManager.class
+velocity-plugin.json
+com/ronaldzav/lunaStaff/DataManager.class
+com/ronaldzav/lunaStaff/DiscordManager.class
+com/ronaldzav/lunaStaff/ChatListener.class
+com/ronaldzav/lunaStaff/ChannelManager.class
+com/ronaldzav/lunaStaff/StaffChatCommand.class
