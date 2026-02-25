@@ -11,7 +11,7 @@ import org.slf4j.Logger;
 
 import java.nio.file.Path;
 
-@Plugin(id = "lunastaff", name = "LunaStaff", version = "1.0-SNAPSHOT",
+@Plugin(id = "lunastaff", name = "LunaStaff", version = "26.2",
         description = "A Velocity plugin for staff chat and Discord integration",
         authors = {"RonaldZav"})
 public class LunaStaff {

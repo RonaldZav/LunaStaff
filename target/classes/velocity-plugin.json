@@ -1,1 +1,1 @@
-{"id":"lunastaff","name":"LunaStaff","version":"1.0-SNAPSHOT","description":"A Velocity plugin for staff chat and Discord integration","authors":["RonaldZav"],"dependencies":[],"main":"com.ronaldzav.lunaStaff.LunaStaff"}
+{"id":"lunastaff","name":"LunaStaff","version":"26.2","description":"A Velocity plugin for staff chat and Discord integration","authors":["RonaldZav"],"dependencies":[],"main":"com.ronaldzav.lunaStaff.LunaStaff"}
